@@ -1,0 +1,14 @@
+MI RUTA DE AZEROTH - APP MOVIL
+
+Para instalar en Android mediante GitHub Pages:
+1. Crea un repositorio nuevo y publico, por ejemplo WOW-Roadmap.
+2. Sube todos los archivos de este ZIP a la raiz del repositorio.
+3. En Settings > Pages, selecciona Deploy from a branch, main, / (root) y Save.
+4. Abre en Chrome la URL que aparece en Pages cuando termine el despliegue.
+5. En el menu de Chrome, toca Instalar aplicacion o Anadir a pantalla de inicio.
+
+La aplicacion guarda el progreso localmente y puede abrirse sin conexion despues de una primera carga correcta en HTTPS. No sincroniza el progreso entre dispositivos. Usa Guardar copia y Restaurar copia para moverlo. No necesita cuenta de Blizzard, servidor propio ni base de datos externa.
+
+Tambien puedes abrir index.html como archivo local; el navegador puede limitar el almacenamiento o la instalacion de la app. Para uso habitual se recomienda GitHub Pages.
+
+Las procedencias y objetivos se han trasladado del roadmap anterior; no se ha hecho una nueva auditoria del botin del juego.
